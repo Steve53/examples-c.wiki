@@ -4,15 +4,15 @@ Displays Hello World.
 
 Compile
 
-    gcc -c hello-world.c
+    gcc -c variables.c
 
 Link
 
-    gcc hello-world.o -o hello-world.exe
+    gcc variables.o -o variables.exe
 
 Run
 
-    ./hello-world.exe
+    ./variables.exe
 
 
 Debugging
